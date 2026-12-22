@@ -2341,3 +2341,14 @@ html, body { max-width: 100%; }
 @media (max-width: 380px) {
   .christmas-section .anthem-title { font-size: 28px; }
 }
+
+/* Brand lockup rule: PUMP white · UP neon yellow · THE white · MUSIC gradient */
+.bl-up { color: var(--lime); -webkit-text-fill-color: var(--lime); }
+.bl-music, .text-gradient {
+  background: linear-gradient(95deg, var(--lime) 10%, var(--magenta) 68%, var(--violet) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+.brand-lockup { white-space: nowrap; }

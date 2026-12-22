@@ -72,6 +72,7 @@
     }
   };
 
+  const BRAND_LOCKUP_HTML = '<span class="brand-lockup">PUMP <span class="bl-up">UP</span> THE <span class="bl-music">MUSIC</span></span>';
   const anthemAudio = document.getElementById("anthemAudio");
   const deckPlayBtn = document.getElementById("deckPlayBtn");
   const deckPlayIcon = document.getElementById("deckPlayIcon");
@@ -304,7 +305,10 @@
         : (waitingForUnlock ? "PULSE READY · TAP SOUND" : "DECK PAUSED");
     }
     if (deckBpmReadout) deckBpmReadout.textContent = meta.bpm + " BPM";
-    if (deckGrooveTitle) deckGrooveTitle.textContent = meta.deckTitle;
+    if (deckGrooveTitle) {
+      if (currentTrackKey === "anthem") deckGrooveTitle.innerHTML = BRAND_LOCKUP_HTML + " · OFFICIAL ANTHEM";
+      else deckGrooveTitle.textContent = meta.deckTitle;
+    }
     if (deckModeChip) deckModeChip.textContent = meta.chip;
 
     // Sticky Music Bar UI
@@ -313,7 +317,10 @@
       barPlayBtn.setAttribute("aria-pressed", String(activePlay));
     }
     if (barPlayIcon) barPlayIcon.textContent = activePlay ? "⏸" : "▶";
-    if (barTrackTitle) barTrackTitle.textContent = meta.title;
+    if (barTrackTitle) {
+      if (currentTrackKey === "anthem") barTrackTitle.innerHTML = BRAND_LOCKUP_HTML;
+      else barTrackTitle.textContent = meta.title;
+    }
     if (barBpmPill) barBpmPill.textContent = meta.bpm + " BPM";
     if (barTrackSub) barTrackSub.textContent = meta.sub;
     if (unlockSoundPill) unlockSoundPill.hidden = !waitingForUnlock;
@@ -1384,13 +1391,21 @@
       titleSize -= 4;
       ctx.font = "800 " + titleSize + "px Syne, sans-serif";
     }
-    ctx.fillStyle = "#F5F6FA";
-    ctx.fillText("PUMP UP", 76, 290);
-    ctx.fillStyle = c1;
-    ctx.shadowColor = c1;
-    ctx.shadowBlur = 30;
-    ctx.fillText("THE MUSIC.", 76, 440);
+    // Brand rule: PUMP white, UP neon yellow, THE white, MUSIC. gradient
     ctx.shadowBlur = 0;
+    let tx = 76;
+    ctx.fillStyle = "#F5F6FA";
+    ctx.fillText("PUMP ", tx, 290);
+    tx += ctx.measureText("PUMP ").width;
+    ctx.fillStyle = BRAND_YELLOW;
+    ctx.fillText("UP", tx, 290);
+    tx = 76;
+    ctx.fillStyle = "#F5F6FA";
+    ctx.fillText("THE ", tx, 440);
+    tx += ctx.measureText("THE ").width;
+    const musicW = ctx.measureText("MUSIC.").width;
+    ctx.fillStyle = brandGradient(ctx, tx, musicW);
+    ctx.fillText("MUSIC.", tx, 440);
 
     ctx.fillStyle = "#D9DBEA";
     ctx.font = "600 40px 'Space Grotesk', sans-serif";
@@ -1456,9 +1471,24 @@
     ctx.fillText("FANS CHOOSE. INDIE WINS.", 80, 1225);
     ctx.fillStyle = "#A4A8C2";
     ctx.font = "700 28px 'JetBrains Mono', monospace";
-    ctx.textAlign = "right";
-    ctx.fillText("PUMPUPTHEMUSIC.COM", W - 80, 1280);
-    ctx.textAlign = "left";
+    ctx.font = "700 28px 'JetBrains Mono', monospace";
+    const footParts = [["PUMP", "#A4A8C2"], ["UP", BRAND_YELLOW], ["THE", "#A4A8C2"], ["MUSIC", null], [".COM", "#A4A8C2"]];
+    const footW = footParts.reduce((a, pr) => a + ctx.measureText(pr[0]).width, 0);
+    let fx = W - 80 - footW;
+    footParts.forEach(([txt, col]) => {
+      const w = ctx.measureText(txt).width;
+      ctx.fillStyle = col === null ? brandGradient(ctx, fx, w) : col;
+      ctx.fillText(txt, fx, 1280);
+      fx += w;
+    });
+  }
+  const BRAND_YELLOW = "#C8FF00";
+  function brandGradient(ctx, x, w) {
+    const g = ctx.createLinearGradient(x, 0, x + w, 0);
+    g.addColorStop(0.10, "#C8FF00");
+    g.addColorStop(0.68, "#FF2A85");
+    g.addColorStop(1.0, "#8B3DFF");
+    return g;
   }
   function roundRect(ctx, x, y, w, h, r) {
     ctx.beginPath();

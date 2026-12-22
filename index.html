@@ -61,7 +61,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="./styles.css?v=1">
+  <link rel="stylesheet" href="./styles.css?v=2">
 </head>
 <body>
   <!-- Background Ambient Rave Stage -->
@@ -105,7 +105,7 @@
         <span class="brand-icon" aria-hidden="true">
           <i></i><i></i><i></i><i></i>
         </span>
-        <span class="brand-text">PUMP<span class="accent-lime">UP</span>THEMUSIC</span>
+        <span class="brand-text">PUMP<span class="bl-up">UP</span>THE<span class="bl-music">MUSIC</span></span>
       </a>
 
       <nav class="site-nav" aria-label="Primary Navigation">
@@ -135,7 +135,7 @@
             01 / 10 · THE INDEPENDENT MUSIC MOVEMENT
           </div>
           <h1 class="hero-title">
-            PUMP UP<br>THE <span class="text-gradient">MUSIC.</span>
+            PUMP <span class="bl-up">UP</span><br>THE <span class="bl-music">MUSIC.</span>
           </h1>
           <p class="hero-subheadline">They built the gates. We are tearing them down.</p>
           <p class="hero-lead">FANS CHOOSE. INDIE WINS.</p>
@@ -174,7 +174,7 @@
           <div class="visualizer-frame" id="visualizerFrame">
             <canvas id="visualizerCanvas" width="640" height="240" aria-label="Interactive audio-reactive soundwave and frequency visualizer"></canvas>
             <div class="visualizer-overlay">
-              <span class="viz-track-name" id="deckGrooveTitle">PUMP UP THE MUSIC · OFFICIAL ANTHEM</span>
+              <span class="viz-track-name" id="deckGrooveTitle"><span class="brand-lockup">PUMP <span class="bl-up">UP</span> THE <span class="bl-music">MUSIC</span></span> · OFFICIAL ANTHEM</span>
               <span class="viz-chip" id="deckModeChip">128 BPM · MP3</span>
             </div>
             <div class="visualizer-hint" id="vizHint">MOVE FOR NEON RIPPLES · CLICK WAVE TO SCRUB</div>
@@ -183,7 +183,7 @@
           <div class="groove-selector" role="group" aria-label="Select pumping track or synth groove">
             <button type="button" class="groove-btn active" data-groove="anthem">
               <span class="g-bpm">128 BPM · ANTHEM</span>
-              <span class="g-name">Pump Up The Music</span>
+              <span class="g-name">Pump <span class="bl-up">Up</span> The <span class="bl-music">Music</span></span>
             </button>
             <button type="button" class="groove-btn" data-groove="acid">
               <span class="g-bpm">128 BPM · SYNTH</span>
@@ -572,7 +572,7 @@
           </div>
         </div>
         <p class="xmas-copy">The countdown ends on Christmas Day. The movement does not.</p>
-        <p class="xmas-chant text-gradient">PUMP UP THE MUSIC.</p>
+        <p class="xmas-chant"><span class="brand-lockup">PUMP <span class="bl-up">UP</span> THE <span class="bl-music">MUSIC.</span></span></p>
         <div class="anthem-actions">
           <a href="#declaration" class="btn btn-primary btn-lg">JOIN THE CROWD</a>
           <a href="#pump-lab" class="btn btn-outline btn-lg">MAKE YOUR POSTER</a>
@@ -584,7 +584,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <span class="brand-text">PUMP<span class="accent-lime">UP</span>THEMUSIC.COM</span>
+        <span class="brand-text">PUMP<span class="bl-up">UP</span>THE<span class="bl-music">MUSIC</span>.COM</span>
         <span class="footer-note">Fans choose. Indie wins. The crowd decides.</span>
       </div>
       <div class="footer-right">
@@ -621,7 +621,7 @@
 
         <div class="bar-track-info">
           <div class="bar-title-row">
-            <span class="bar-track-title" id="barTrackTitle">PUMP UP THE MUSIC</span>
+            <span class="bar-track-title" id="barTrackTitle"><span class="brand-lockup">PUMP <span class="bl-up">UP</span> THE <span class="bl-music">MUSIC</span></span></span>
             <span class="bar-bpm-pill" id="barBpmPill">128 BPM</span>
           </div>
           <div class="bar-sub-row">
@@ -657,6 +657,6 @@
   <!-- Toast notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=1" defer></script>
+  <script src="./app.js?v=2" defer></script>
 </body>
 </html>
