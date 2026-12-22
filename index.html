@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pump Up The Music — The Independent Music Movement. Fans Choose. Indie Wins.</title>
+  <meta name="description" content="They built the gates. We are tearing them down. Pump Up The Music is the independent music movement: a constitution, a treasury, a ledger and millions of ears. The crowd decides.">
+  <meta name="keywords" content="Pump Up The Music, PumpUpTheMusic, independent music movement, indie music, fans choose, indie wins, declaration, constitution, treasury, Christmas Day">
+  <meta name="theme-color" content="#07070D">
+  <link rel="canonical" href="https://pumpupthemusic.com/">
+
+  <!-- Favicons (relative so they resolve on github.io/pumpupthemusic/ and pumpupthemusic.com) -->
+  <link rel="icon" href="./favicon.ico" sizes="any">
+  <link rel="shortcut icon" href="./favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pump Up The Music">
+  <meta property="og:title" content="Pump Up The Music — The Independent Music Movement">
+  <meta property="og:description" content="They built the gates. We are tearing them down. Fans choose. Indie wins.">
+  <meta property="og:url" content="https://pumpupthemusic.com/">
+  <meta property="og:image" content="https://pumpupthemusic.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pump Up The Music — They built the gates. We are tearing them down.">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pump Up The Music — The Independent Music Movement">
+  <meta name="twitter:description" content="They built the gates. We are tearing them down. Fans choose. Indie wins.">
+  <meta name="twitter:image" content="https://pumpupthemusic.com/og-image.png">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Pump Up The Music",
+        "alternateName": "PumpUpTheMusic.com",
+        "url": "https://pumpupthemusic.com/",
+        "description": "The independent music movement. Fans choose. Indie wins."
+      },
+      {
+        "@type": "Organization",
+        "name": "Pump Up The Music",
+        "url": "https://pumpupthemusic.com/",
+        "logo": "https://pumpupthemusic.com/apple-touch-icon.png",
+        "slogan": "Fans choose. Indie wins."
+      }
+    ]
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css?v=1">
+</head>
+<body>
+  <!-- Background Ambient Rave Stage -->
+  <div class="stage-bg" aria-hidden="true">
+    <div class="glow glow-lime"></div>
+    <div class="glow glow-magenta"></div>
+    <div class="glow glow-violet"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Top Movement Ticker -->
+  <div class="ticker-bar" aria-label="Movement ticker">
+    <div class="ticker-label">
+      <span class="pulse-dot"></span>
+      <span>MOVEMENT</span>
+    </div>
+    <div class="ticker-viewport">
+      <div class="ticker-track" id="tickerTrack">
+        <span class="ticker-item"><strong class="t-lime">2009</strong> THE SPARK</span>
+        <span class="ticker-item"><strong class="t-magenta">502,672</strong> DOWNLOADS IN A WEEK</span>
+        <span class="ticker-item"><strong class="t-violet">NO GATEKEEPERS</strong></span>
+        <span class="ticker-item"><strong class="t-lime">THE CROWD DECIDES</strong></span>
+        <span class="ticker-item"><strong class="t-magenta">100% FOR ARTISTS</strong></span>
+        <span class="ticker-item"><strong class="t-violet">CHRISTMAS DAY</strong> COUNTDOWN</span>
+        <span class="ticker-item"><strong class="t-lime">FANS CHOOSE. INDIE WINS.</strong></span>
+        <span class="ticker-item" aria-hidden="true"><strong class="t-lime">2009</strong> THE SPARK</span>
+        <span class="ticker-item" aria-hidden="true"><strong class="t-magenta">502,672</strong> DOWNLOADS IN A WEEK</span>
+        <span class="ticker-item" aria-hidden="true"><strong class="t-violet">NO GATEKEEPERS</strong></span>
+        <span class="ticker-item" aria-hidden="true"><strong class="t-lime">THE CROWD DECIDES</strong></span>
+        <span class="ticker-item" aria-hidden="true"><strong class="t-magenta">100% FOR ARTISTS</strong></span>
+        <span class="ticker-item" aria-hidden="true"><strong class="t-violet">CHRISTMAS DAY</strong> COUNTDOWN</span>
+        <span class="ticker-item" aria-hidden="true"><strong class="t-lime">FANS CHOOSE. INDIE WINS.</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Pump Up The Music Home">
+        <span class="brand-icon" aria-hidden="true">
+          <i></i><i></i><i></i><i></i>
+        </span>
+        <span class="brand-text">PUMP<span class="accent-lime">UP</span>THEMUSIC</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="#story">The Story</a>
+        <a href="#engine">The Engine</a>
+        <a href="#ranks">Ways In</a>
+        <a href="#declaration">Declaration</a>
+        <a href="#treasury">Treasury</a>
+        <a href="#constitution">Constitution</a>
+        <a href="#pump-lab">Pump Lab</a>
+      </nav>
+
+      <button type="button" class="btn btn-audio-nav" id="navAudioBtn" aria-pressed="false">
+        <span class="eq-mini" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span id="navAudioLabel">PUMP</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 01 / 10 — THE INDEPENDENT MUSIC MOVEMENT -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-pill">
+            <span class="dot"></span>
+            01 / 10 · THE INDEPENDENT MUSIC MOVEMENT
+          </div>
+          <h1 class="hero-title">
+            PUMP UP<br>THE <span class="text-gradient">MUSIC.</span>
+          </h1>
+          <p class="hero-subheadline">They built the gates. We are tearing them down.</p>
+          <p class="hero-lead">FANS CHOOSE. INDIE WINS.</p>
+
+          <div class="hero-actions">
+            <a href="#declaration" class="btn btn-primary btn-lg">JOIN THE CROWD</a>
+            <a href="#uprising" class="btn btn-outline btn-lg">THE UPRISING</a>
+          </div>
+
+          <div class="proof-callout" aria-label="2009 chart proof">
+            <div class="proof-year">2009</div>
+            <div class="proof-divider" aria-hidden="true"></div>
+            <div class="proof-stats">
+              <div class="proof-number">502,672 downloads in a week</div>
+              <div class="proof-caption">A crowd with no budget beat the machine.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Pumping Music Deck & Audio-Reactive Visualizer -->
+        <div class="deck-card" id="musicDeck">
+          <div class="deck-top">
+            <div class="deck-title-group">
+              <span class="live-badge" id="deckStatusBadge">
+                <span class="live-dot"></span>
+                <span id="deckStatusText">DECK READY</span>
+              </span>
+              <span class="deck-bpm" id="deckBpmReadout">128 BPM</span>
+            </div>
+            <div class="deck-step-leds" id="stepLeds" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+
+          <div class="visualizer-frame" id="visualizerFrame">
+            <canvas id="visualizerCanvas" width="640" height="240" aria-label="Interactive audio-reactive soundwave and frequency visualizer"></canvas>
+            <div class="visualizer-overlay">
+              <span class="viz-track-name" id="deckGrooveTitle">PUMP UP THE MUSIC · OFFICIAL ANTHEM</span>
+              <span class="viz-chip" id="deckModeChip">128 BPM · MP3</span>
+            </div>
+            <div class="visualizer-hint" id="vizHint">MOVE FOR NEON RIPPLES · CLICK WAVE TO SCRUB</div>
+          </div>
+
+          <div class="groove-selector" role="group" aria-label="Select pumping track or synth groove">
+            <button type="button" class="groove-btn active" data-groove="anthem">
+              <span class="g-bpm">128 BPM · ANTHEM</span>
+              <span class="g-name">Pump Up The Music</span>
+            </button>
+            <button type="button" class="groove-btn" data-groove="acid">
+              <span class="g-bpm">128 BPM · SYNTH</span>
+              <span class="g-name">Acid Bassline</span>
+            </button>
+            <button type="button" class="groove-btn" data-groove="rave">
+              <span class="g-bpm">136 BPM · SYNTH</span>
+              <span class="g-name">Rave Synth</span>
+            </button>
+            <button type="button" class="groove-btn" data-groove="electro">
+              <span class="g-bpm">122 BPM · SYNTH</span>
+              <span class="g-name">Indie Electro</span>
+            </button>
+          </div>
+
+          <div class="deck-controls">
+            <button type="button" class="btn btn-deck-play" id="deckPlayBtn" aria-pressed="false">
+              <span id="deckPlayIcon">▶</span>
+              <span id="deckPlayLabel">PLAY DECK</span>
+            </button>
+
+            <div class="volume-wrap">
+              <button type="button" class="btn-icon-only" id="deckMuteBtn" aria-label="Toggle mute" aria-pressed="false">
+                🔊
+              </button>
+              <input type="range" id="deckVolume" min="0" max="100" value="72" aria-label="Master volume">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / 10 — THE UPRISING -->
+    <section class="section section-alt" id="uprising">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">02 / 10 · THE UPRISING</span>
+          <h2 class="section-title uprising-title">THE LARGEST DISRUPTION TO MEDIA THE INDIE WORLD HAS EVER SEEN.</h2>
+        </div>
+        <div class="uprising-body">
+          <p class="uprising-lead">In 2009 a crowd with no budget beat the machine at its own game. We are taking that spark and building the movement around it: a constitution, a treasury, a ledger and millions of ears.</p>
+          <p class="uprising-chant">No gatekeepers. No permission. No more waiting to be discovered. <span class="text-gradient">We discover. We decide.</span></p>
+          <div class="uprising-pillars">
+            <span>CONSTITUTION</span><span>TREASURY</span><span>LEDGER</span><span>MILLIONS OF EARS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / 10 — THE STORY -->
+    <section class="section" id="story">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">03 / 10 · THE STORY</span>
+          <h2 class="section-title">How a crowd beat the machine.</h2>
+        </div>
+        <ol class="timeline">
+          <li class="tl-item">
+            <div class="tl-when">2009</div>
+            <h3 class="tl-what">The spark</h3>
+            <p>Jon and Tracy Morter start a Facebook group to stop a fifth straight talent-show Christmas number one.</p>
+          </li>
+          <li class="tl-item">
+            <div class="tl-when">The Week</div>
+            <h3 class="tl-what">The crowd moves</h3>
+            <p>The group nears a million followers. In one week the song sells 502,672 downloads, a UK record.</p>
+          </li>
+          <li class="tl-item">
+            <div class="tl-when">After</div>
+            <h3 class="tl-what">The lesson</h3>
+            <p>A protest ends when the week does. Nobody built the system to keep it going.</p>
+          </li>
+          <li class="tl-item tl-now">
+            <div class="tl-when">NOW</div>
+            <h3 class="tl-what">The movement</h3>
+            <p>We build that system: a constitution, treasury and ledger. A cycle that never stops.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 04 / 10 — MACHINE VERSUS MOVEMENT -->
+    <section class="section section-alt" id="versus">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">04 / 10 · MACHINE VERSUS MOVEMENT</span>
+          <h2 class="section-title">Pick a side.</h2>
+        </div>
+        <div class="versus-grid">
+          <button type="button" class="versus-col versus-machine" id="versusMachine" aria-pressed="false">
+            <h3>THE MACHINE</h3>
+            <ul>
+              <li><span class="vx">×</span> Gatekeepers choose</li>
+              <li><span class="vx">×</span> Budgets hidden</li>
+              <li><span class="vx">×</span> Artists sign away control</li>
+              <li><span class="vx">×</span> Fans are an audience</li>
+              <li><span class="vx">×</span> Hype is manufactured</li>
+              <li><span class="vx">×</span> Rules change in private</li>
+            </ul>
+          </button>
+          <button type="button" class="versus-col versus-movement picked" id="versusMovement" aria-pressed="true">
+            <h3>THE MOVEMENT</h3>
+            <ul>
+              <li><span class="vm">&gt;</span> The crowd chooses</li>
+              <li><span class="vm">&gt;</span> Every spend public</li>
+              <li><span class="vm">&gt;</span> Artists keep their rights</li>
+              <li><span class="vm">&gt;</span> Fans are the power</li>
+              <li><span class="vm">&gt;</span> Real listeners only</li>
+              <li><span class="vm">&gt;</span> Rules written in the open</li>
+            </ul>
+          </button>
+        </div>
+        <p class="versus-status" id="versusStatus" role="status" aria-live="polite">YOUR SIDE: THE MOVEMENT</p>
+      </div>
+    </section>
+
+    <!-- 05 / 10 — THE ENGINE -->
+    <section class="section" id="engine">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">05 / 10 · THE ENGINE</span>
+          <h2 class="section-title">Five moves. Never ending.</h2>
+        </div>
+        <div class="engine-track" id="engineTrack">
+          <button type="button" class="engine-step active" data-step="0"><span class="engine-num">1</span><span class="engine-name">NOMINATE</span><span class="engine-desc">Scouts bring the tracks.</span></button>
+          <button type="button" class="engine-step" data-step="1"><span class="engine-num">2</span><span class="engine-name">COIN</span><span class="engine-desc">Each track gets its own community coin.</span></button>
+          <button type="button" class="engine-step" data-step="2"><span class="engine-num">3</span><span class="engine-name">VOTE</span><span class="engine-desc">Holders choose what the fund backs.</span></button>
+          <button type="button" class="engine-step" data-step="3"><span class="engine-num">4</span><span class="engine-name">PUMP</span><span class="engine-desc">Marketing, content, production, live shows.</span></button>
+          <button type="button" class="engine-step" data-step="4"><span class="engine-num">5</span><span class="engine-name">REPORT</span><span class="engine-desc">Every vote and spend on the public ledger.</span></button>
+        </div>
+        <div class="engine-cycle" aria-hidden="true"><span id="engineCycleFill"></span></div>
+        <p class="engine-note">Listening is open to everyone. No wallet needed. Real listening only.</p>
+      </div>
+    </section>
+
+    <!-- 06 / 10 — WAYS IN -->
+    <section class="section section-alt" id="ranks">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">06 / 10 · WAYS IN</span>
+          <h2 class="section-title">Choose your rank.</h2>
+        </div>
+        <div class="roles-grid" role="tablist" aria-label="Choose your rank">
+          <button type="button" class="role-card active" role="tab" aria-selected="true" data-rank="pumper">
+            <span class="role-tag">RANK 01</span>
+            <h3 class="role-name">PUMPER</h3>
+            <p class="role-copy">Stream and share.</p>
+          </button>
+          <button type="button" class="role-card" role="tab" aria-selected="false" data-rank="selector">
+            <span class="role-tag">RANK 02</span>
+            <h3 class="role-name">SELECTOR</h3>
+            <p class="role-copy">Vote on tracks and budgets.</p>
+          </button>
+          <button type="button" class="role-card" role="tab" aria-selected="false" data-rank="scout">
+            <span class="role-tag">RANK 03</span>
+            <h3 class="role-name">SCOUT</h3>
+            <p class="role-copy">Nominate artists.</p>
+          </button>
+          <button type="button" class="role-card" role="tab" aria-selected="false" data-rank="steward">
+            <span class="role-tag">RANK 04</span>
+            <h3 class="role-name">STEWARD</h3>
+            <p class="role-copy">Stand for election.</p>
+          </button>
+        </div>
+        <div class="role-panel" id="rankPanel" role="tabpanel"></div>
+      </div>
+    </section>
+
+    <!-- 07 / 10 — THE DECLARATION -->
+    <section class="section" id="declaration">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">07 / 10 · THE DECLARATION</span>
+          <h2 class="section-title">Ten articles. One uprising.</h2>
+        </div>
+        <ol class="declaration-grid">
+          <li><span class="decl-num">01</span> The crowd decides</li>
+          <li><span class="decl-num">02</span> Listening is free to all</li>
+          <li><span class="decl-num">03</span> Real listeners only</li>
+          <li><span class="decl-num">04</span> Artists keep their rights</li>
+          <li><span class="decl-num">05</span> Every spend is public</li>
+          <li><span class="decl-num">06</span> One voice cannot own the vote</li>
+          <li><span class="decl-num">07</span> Conflicts are declared</li>
+          <li><span class="decl-num">08</span> Rules are written in the open</li>
+          <li><span class="decl-num">09</span> Power rotates</li>
+          <li><span class="decl-num">10</span> The cycle never ends</li>
+        </ol>
+        <div class="pledge-box" id="pledgeBox">
+          <div class="pledge-field field">
+            <label for="pledgeName">Sign your name or handle (optional)</label>
+            <input type="text" id="pledgeName" maxlength="32" placeholder="e.g. @indie_rebel" autocomplete="off">
+          </div>
+          <button type="button" class="btn btn-primary btn-lg pledge-btn" id="pledgeBtn">✍ SIGN THE DECLARATION · JOIN THE CROWD</button>
+          <div class="pledge-count-wrap">
+            <span class="pledge-count" id="pledgeCount">0</span>
+            <span class="pledge-count-label">PLEDGES SIGNED</span>
+          </div>
+          <p class="pledge-status" id="pledgeStatus" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 / 10 — TREASURY -->
+    <section class="section section-alt" id="treasury">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">08 / 10 · TREASURY</span>
+          <h2 class="section-title">Royalties fund artists.</h2>
+          <p class="section-lead">Catalogue royalties flow into independent artist growth. The crowd votes on where it goes.</p>
+        </div>
+        <div class="treasury-grid">
+          <div class="treasury-visual">
+            <div class="donut-wrap">
+              <canvas id="treasuryDonut" width="320" height="320" aria-label="Treasury split: Marketing 30%, Content 25%, Production 20%, Live events 15%, Artist support 10%"></canvas>
+              <div class="donut-center"><strong>100%</strong><span>FOR ARTISTS</span></div>
+            </div>
+          </div>
+          <div class="treasury-alloc">
+            <div class="field alloc-field">
+              <label for="royaltyInput">Royalty pool to allocate</label>
+              <input type="text" inputmode="decimal" id="royaltyInput" placeholder="e.g. 100000" autocomplete="off">
+            </div>
+            <ul class="alloc-list" id="allocList">
+              <li data-pct="30" style="--c:#C8FF00"><span class="alloc-swatch"></span><span class="alloc-name">Marketing</span><span class="alloc-bar"><i style="width:100%"></i></span><strong class="alloc-pct">30%</strong><span class="alloc-amt" id="allocMarketing">—</span></li>
+              <li data-pct="25" style="--c:#FF2A85"><span class="alloc-swatch"></span><span class="alloc-name">Content</span><span class="alloc-bar"><i style="width:83.3%"></i></span><strong class="alloc-pct">25%</strong><span class="alloc-amt" id="allocContent">—</span></li>
+              <li data-pct="20" style="--c:#8B3DFF"><span class="alloc-swatch"></span><span class="alloc-name">Production</span><span class="alloc-bar"><i style="width:66.7%"></i></span><strong class="alloc-pct">20%</strong><span class="alloc-amt" id="allocProduction">—</span></li>
+              <li data-pct="15" style="--c:#00E5FF"><span class="alloc-swatch"></span><span class="alloc-name">Live events</span><span class="alloc-bar"><i style="width:50%"></i></span><strong class="alloc-pct">15%</strong><span class="alloc-amt" id="allocLive">—</span></li>
+              <li data-pct="10" style="--c:#FFB800"><span class="alloc-swatch"></span><span class="alloc-name">Artist support</span><span class="alloc-bar"><i style="width:33.3%"></i></span><strong class="alloc-pct">10%</strong><span class="alloc-amt" id="allocSupport">—</span></li>
+              <li class="alloc-total"><span class="alloc-name">Total</span><strong class="alloc-pct">100%</strong><span class="alloc-amt" id="allocTotal">—</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09 / 10 — CONSTITUTION -->
+    <section class="section" id="constitution">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">09 / 10 · CONSTITUTION</span>
+          <h2 class="section-title">The rules we write together.</h2>
+        </div>
+        <div class="constitution-reader">
+          <div class="article-tabs" role="tablist" aria-label="Constitution articles" id="articleTabs">
+            <button type="button" class="article-tab active" role="tab" aria-selected="true" data-article="0">I</button>
+            <button type="button" class="article-tab" role="tab" aria-selected="false" data-article="1">II</button>
+            <button type="button" class="article-tab" role="tab" aria-selected="false" data-article="2">III</button>
+            <button type="button" class="article-tab" role="tab" aria-selected="false" data-article="3">IV</button>
+            <button type="button" class="article-tab" role="tab" aria-selected="false" data-article="4">V</button>
+            <button type="button" class="article-tab" role="tab" aria-selected="false" data-article="5">VI</button>
+            <button type="button" class="article-tab" role="tab" aria-selected="false" data-article="6">VII</button>
+            <button type="button" class="article-tab" role="tab" aria-selected="false" data-article="7">VIII</button>
+            <button type="button" class="article-tab" role="tab" aria-selected="false" data-article="8">IX</button>
+          </div>
+          <article class="article-page" id="articlePage" role="tabpanel" aria-live="polite">
+            <span class="article-label" id="articleLabel">ARTICLE I</span>
+            <h3 class="article-title" id="articleTitle">The crowd decides</h3>
+            <p class="article-text" id="articleText">Authority belongs to the community, never one group.</p>
+            <div class="article-nav">
+              <button type="button" class="btn btn-outline btn-sm" id="articlePrev">← PREVIOUS</button>
+              <span class="article-pos" id="articlePos">1 / 9</span>
+              <button type="button" class="btn btn-outline btn-sm" id="articleNext">NEXT →</button>
+            </div>
+          </article>
+          <div class="article-all" id="articleAll"></div>
+        </div>
+
+        <div class="proposal-box">
+          <div class="studio-head">
+            <div>
+              <span class="section-kicker">OPEN PROPOSALS</span>
+              <h3 class="studio-title">Propose a rule</h3>
+            </div>
+          </div>
+          <form class="proposal-form" id="proposalForm" novalidate>
+            <div class="field">
+              <label for="proposalTitle">Proposal title</label>
+              <input type="text" id="proposalTitle" maxlength="70" placeholder="e.g. Publish every marketing invoice within 7 days" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="proposalArticle">Amends article</label>
+              <select id="proposalArticle">
+                <option value="New rule">New rule</option>
+                <option>ARTICLE I · The crowd decides</option>
+                <option>ARTICLE II · Open proposals</option>
+                <option>ARTICLE III · Capped power</option>
+                <option>ARTICLE IV · Clean hands</option>
+                <option>ARTICLE V · Public money</option>
+                <option>ARTICLE VI · Real listeners</option>
+                <option>ARTICLE VII · Artist freedom</option>
+                <option>ARTICLE VIII · Rotating stewards</option>
+                <option>ARTICLE IX · Amendments</option>
+              </select>
+            </div>
+            <div class="field proposal-detail">
+              <label for="proposalText">Proposal text</label>
+              <textarea id="proposalText" maxlength="400" rows="3" placeholder="e.g. Every spend over a set amount is posted to the public ledger with receipts."></textarea>
+            </div>
+            <div class="field">
+              <label for="proposalAuthor">Your handle (optional)</label>
+              <input type="text" id="proposalAuthor" maxlength="32" placeholder="e.g. @scout_london" autocomplete="off">
+            </div>
+            <div class="studio-actions proposal-actions">
+              <button type="submit" class="btn btn-primary">SUBMIT OPEN PROPOSAL</button>
+            </div>
+            <p class="studio-status" id="proposalStatus" role="status" aria-live="polite"></p>
+          </form>
+          <div class="proposal-preview" id="proposalPreview" aria-live="polite">
+            <span class="preview-tag">LIVE PREVIEW</span>
+            <div class="proposal-card preview-card">
+              <div class="proposal-meta"><span id="pvId">PROP-001</span><span id="pvArticle">New rule</span></div>
+              <h4 id="pvTitle">Your proposal title</h4>
+              <p id="pvText">Your proposal text appears here as you type.</p>
+              <div class="proposal-foot"><span id="pvAuthor">Proposed by the crowd</span><span class="proposal-state">OPEN FOR DEBATE</span></div>
+            </div>
+          </div>
+          <div class="proposal-list" id="proposalList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE PUMP LAB -->
+    <section class="section section-alt" id="pump-lab">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">THE PUMP LAB</span>
+          <h2 class="section-title">Make your Movement Poster.</h2>
+        </div>
+        <div class="studio-wrap">
+          <div class="studio-grid">
+            <form class="studio-form" id="labForm" novalidate>
+              <div class="field">
+                <span class="field-label">Your rank</span>
+                <div class="palette-picker rank-picker" role="radiogroup" aria-label="Rank for poster" id="labRankPicker">
+                  <button type="button" class="palette-btn active" data-rank="pumper">PUMPER</button>
+                  <button type="button" class="palette-btn" data-rank="selector">SELECTOR</button>
+                  <button type="button" class="palette-btn" data-rank="scout">SCOUT</button>
+                  <button type="button" class="palette-btn" data-rank="steward">STEWARD</button>
+                </div>
+              </div>
+              <div class="field">
+                <label for="labHandle">Handle (optional)</label>
+                <input type="text" id="labHandle" maxlength="28" placeholder="e.g. @indie_rebel" autocomplete="off">
+              </div>
+              <div class="field">
+                <label for="labCity">City (optional)</label>
+                <input type="text" id="labCity" maxlength="28" placeholder="e.g. London" autocomplete="off">
+              </div>
+              <div class="field">
+                <span class="field-label">Neon palette</span>
+                <div class="palette-picker" role="radiogroup" aria-label="Poster palette" id="labPalettePicker">
+                  <button type="button" class="palette-btn active" data-palette="lime">Cyber Lime</button>
+                  <button type="button" class="palette-btn" data-palette="magenta">Rave Magenta</button>
+                  <button type="button" class="palette-btn" data-palette="violet">Ultraviolet</button>
+                </div>
+              </div>
+              <div class="studio-actions">
+                <button type="button" class="btn btn-primary" id="downloadPosterBtn">↓ DOWNLOAD PNG POSTER</button>
+                <button type="button" class="btn btn-outline" id="copyRallyBtn">COPY RALLYING CRY</button>
+              </div>
+              <p class="studio-status" id="labStatus" role="status" aria-live="polite"></p>
+            </form>
+            <div class="studio-preview">
+              <canvas id="posterCanvas" width="1080" height="1350" aria-label="Live generated movement poster and rank card"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 / 10 — CHRISTMAS DAY -->
+    <section class="anthem-section christmas-section" id="christmas">
+      <div class="container anthem-inner">
+        <p class="anthem-sub">10 / 10 · CHRISTMAS DAY</p>
+        <h2 class="anthem-title">A MOVEMENT<br>THAT NEVER ENDS.</h2>
+        <div class="countdown-box xmas-countdown" id="countdownClock" aria-label="Countdown to Christmas Day">
+          <div class="countdown-label" id="countdownLabel">COUNTDOWN TO CHRISTMAS DAY · 25 DEC 2026 · 00:00 GMT</div>
+          <div class="countdown-digits">
+            <span><strong id="cdDays">00</strong><small>DAYS</small></span>
+            <i>:</i>
+            <span><strong id="cdHours">00</strong><small>HRS</small></span>
+            <i>:</i>
+            <span><strong id="cdMins">00</strong><small>MIN</small></span>
+            <i>:</i>
+            <span><strong id="cdSecs">00</strong><small>SEC</small></span>
+          </div>
+        </div>
+        <p class="xmas-copy">The countdown ends on Christmas Day. The movement does not.</p>
+        <p class="xmas-chant text-gradient">PUMP UP THE MUSIC.</p>
+        <div class="anthem-actions">
+          <a href="#declaration" class="btn btn-primary btn-lg">JOIN THE CROWD</a>
+          <a href="#pump-lab" class="btn btn-outline btn-lg">MAKE YOUR POSTER</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-text">PUMP<span class="accent-lime">UP</span>THEMUSIC.COM</span>
+        <span class="footer-note">Fans choose. Indie wins. The crowd decides.</span>
+      </div>
+      <div class="footer-right">
+        <div class="footer-links">
+          <a href="#story">The Story</a>
+          <a href="#engine">The Engine</a>
+          <a href="#declaration">Declaration</a>
+          <a href="#treasury">Treasury</a>
+          <a href="#constitution">Constitution</a>
+          <a href="#pump-lab">Pump Lab</a>
+        </div>
+        <div class="visitor-counter" aria-label="Site visitor count">
+          Visits: <strong id="visitCount">1</strong>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Hidden Official Anthem Audio Element -->
+  <audio id="anthemAudio" src="./assets/pump-up-the-music.mp3?v=1" autoplay playsinline webkit-playsinline preload="auto" loop></audio>
+
+  <!-- Sticky Bottom Interactive Music Bar -->
+  <div class="music-bar" id="musicBar" role="region" aria-label="Pump Up The Music Interactive Music Bar">
+    <button type="button" class="unlock-pill" id="unlockSoundPill" hidden>
+      <span class="unlock-dot" aria-hidden="true"></span>
+      <span>🔊 TAP ANYWHERE FOR SOUND · PUMP UP THE MUSIC</span>
+    </button>
+
+    <div class="music-bar-inner">
+      <div class="bar-left">
+        <button type="button" class="bar-play-btn" id="barPlayBtn" aria-label="Play or pause music" aria-pressed="false">
+          <span id="barPlayIcon">▶</span>
+        </button>
+
+        <div class="bar-track-info">
+          <div class="bar-title-row">
+            <span class="bar-track-title" id="barTrackTitle">PUMP UP THE MUSIC</span>
+            <span class="bar-bpm-pill" id="barBpmPill">128 BPM</span>
+          </div>
+          <div class="bar-sub-row">
+            <canvas id="barEqCanvas" width="96" height="24" aria-hidden="true"></canvas>
+            <span class="bar-track-sub" id="barTrackSub">Official Anthem</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="bar-center">
+        <div class="bar-wave-wrap" id="barWaveWrap" title="Click or drag to scrub track">
+          <canvas id="barWaveCanvas" width="360" height="36" aria-label="Interactive animated waveform progress bar"></canvas>
+        </div>
+        <span class="bar-time" id="barTimeReadout">0:00 / 0:30</span>
+      </div>
+
+      <div class="bar-right">
+        <div class="bar-switcher" role="group" aria-label="Quick track switcher">
+          <button type="button" class="bar-chip active" data-groove="anthem">Anthem</button>
+          <button type="button" class="bar-chip" data-groove="acid">Acid</button>
+          <button type="button" class="bar-chip" data-groove="rave">Rave</button>
+          <button type="button" class="bar-chip" data-groove="electro">Indie</button>
+        </div>
+
+        <div class="bar-vol-wrap">
+          <button type="button" class="btn-icon-only bar-mute-btn" id="barMuteBtn" aria-label="Toggle mute" aria-pressed="false">🔊</button>
+          <input type="range" id="barVolume" min="0" max="100" value="80" aria-label="Music bar volume">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js?v=1" defer></script>
+</body>
+</html>
