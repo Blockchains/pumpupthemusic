@@ -64,8 +64,8 @@
       title: "PUMP UP THE MUSIC",
       deckTitle: "PUMP UP THE MUSIC · OFFICIAL ANTHEM",
       sub: "Official Anthem",
-      chip: "128 BPM · MP3",
-      bpm: 128,
+      chip: "130 BPM · 256K MP3",
+      bpm: 130,
       type: "mp3"
     },
     acid: {

@@ -163,7 +163,7 @@
                 <span class="live-dot"></span>
                 <span id="deckStatusText">DECK READY</span>
               </span>
-              <span class="deck-bpm" id="deckBpmReadout">128 BPM</span>
+              <span class="deck-bpm" id="deckBpmReadout">130 BPM</span>
             </div>
             <div class="deck-step-leds" id="stepLeds" aria-hidden="true">
               <span></span><span></span><span></span><span></span>
@@ -175,14 +175,14 @@
             <canvas id="visualizerCanvas" width="640" height="240" aria-label="Interactive audio-reactive soundwave and frequency visualizer"></canvas>
             <div class="visualizer-overlay">
               <span class="viz-track-name" id="deckGrooveTitle"><span class="brand-lockup">PUMP <span class="bl-up">UP</span> THE <span class="bl-music">MUSIC</span></span> · OFFICIAL ANTHEM</span>
-              <span class="viz-chip" id="deckModeChip">128 BPM · MP3</span>
+              <span class="viz-chip" id="deckModeChip">130 BPM · 256K MP3</span>
             </div>
             <div class="visualizer-hint" id="vizHint">MOVE FOR NEON RIPPLES · CLICK WAVE TO SCRUB</div>
           </div>
 
           <div class="groove-selector" role="group" aria-label="Select pumping track or synth groove">
             <button type="button" class="groove-btn active" data-groove="anthem">
-              <span class="g-bpm">128 BPM · ANTHEM</span>
+              <span class="g-bpm">130 BPM · ANTHEM</span>
               <span class="g-name">Pump <span class="bl-up">Up</span> The <span class="bl-music">Music</span></span>
             </button>
             <button type="button" class="groove-btn" data-groove="acid">
@@ -610,7 +610,7 @@
   </footer>
 
   <!-- Hidden Official Anthem Audio Element -->
-  <audio id="anthemAudio" src="./assets/pump-up-the-music.mp3?v=1" autoplay playsinline webkit-playsinline preload="auto" loop></audio>
+  <audio id="anthemAudio" src="./assets/pump-up-the-music.mp3?v=2" autoplay playsinline webkit-playsinline preload="auto" loop></audio>
 
   <!-- Sticky Bottom Interactive Music Bar -->
   <div class="music-bar" id="musicBar" role="region" aria-label="Pump Up The Music Interactive Music Bar">
@@ -628,7 +628,7 @@
         <div class="bar-track-info">
           <div class="bar-title-row">
             <span class="bar-track-title" id="barTrackTitle"><span class="brand-lockup">PUMP <span class="bl-up">UP</span> THE <span class="bl-music">MUSIC</span></span></span>
-            <span class="bar-bpm-pill" id="barBpmPill">128 BPM</span>
+            <span class="bar-bpm-pill" id="barBpmPill">130 BPM</span>
           </div>
           <div class="bar-sub-row">
             <canvas id="barEqCanvas" width="96" height="24" aria-hidden="true"></canvas>
@@ -641,7 +641,7 @@
         <div class="bar-wave-wrap" id="barWaveWrap" title="Click or drag to scrub track">
           <canvas id="barWaveCanvas" width="360" height="36" aria-label="Interactive animated waveform progress bar"></canvas>
         </div>
-        <span class="bar-time" id="barTimeReadout">0:00 / 0:30</span>
+        <span class="bar-time" id="barTimeReadout">0:00 / 0:59</span>
       </div>
 
       <div class="bar-right">
@@ -663,6 +663,6 @@
   <!-- Toast notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=3" defer></script>
+  <script src="./app.js?v=4" defer></script>
 </body>
 </html>
